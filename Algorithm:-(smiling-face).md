@@ -1,4 +1,4 @@
-This algorithm is called (smiling face) or 8-D because it uses an eight-dimensional vector to embed bits. The vector is formed from DCT coefficients. The processed video is visually indistinguishable from the original video.
+This algorithm is called (smiling face) or 8-D because it uses an eight-dimensional vector to embed bits. The vector is formed from DCT coefficients. The processed video is visually indistinguishable from the original video. Here's the before and after.
 
 ![](http://s2.postimg.org/bn50pcgux/smilingface.png)
 
