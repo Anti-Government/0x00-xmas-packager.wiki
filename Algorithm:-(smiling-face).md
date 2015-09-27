@@ -13,6 +13,6 @@ Error Code = A repetition code that corrects errors. Reduces bitrate. For YouTub
 
 # Payload
 
-1. Payload: (For 720p video) 180KB bytes per second
+1. Payload: (For 720p video) 180KB per second
 
 2. YouTube's Payload: (For 720p video) 200 bytes per second
