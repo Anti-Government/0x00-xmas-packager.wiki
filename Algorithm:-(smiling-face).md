@@ -7,9 +7,9 @@ The luminance channel of the video is used. PSNR is very high, around 47db.
 # For YouTube
 T = 10, Error Code = 900
 
-T = A thresholding variable that controls the strength of DCT embedding. Past 20 will no nothing but cause distortion without increasing robustness. Increase this value to increase robustness but increase distortion.
+T = A thresholding variable that controls the strength of DCT embedding. Past 20 won't anything to fragility and will cause video distortion without increasing robustness. Increase this value to increase robustness but increase distortion.
 
-Error Code = A repetition code that corrects errors. Reduces bitrate. For YouTube, use 900.
+Error Code = A repetition code that corrects errors. Reduces bitrate. For YouTube, use 900. This uses the r(900, 1) code.
 
 # Payload
 
