@@ -11,3 +11,9 @@ T = The amount of pixels to threshold. Lower this to threshold more pixels, and 
 G = The amount by which to brighten thresholdred pixels. Raise this to add robustness.
 Block_Size = If this is 2, then that means 2x2 pixel blocks will be coded as "checkerboards". Lower this to raise bitrate.
 Error Code= 50 is good. Raise this to raise robustness, but lower bitrate.
+
+# Payload
+
+Payload (Block size 2) 720KB per second.
+
+YouTube Payload (Using above settings) 14.4KB per second.
