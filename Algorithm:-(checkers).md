@@ -2,6 +2,8 @@ The algorithm is called checkers because of the characteristic checkerboard patt
 
 ![](http://s18.postimg.org/vvuaxlhuh/checkers.png)
 
+This pattern is caused because the alternating pixel values are increased in order to embed the bits. This is formed from the square alternating sgn matrix of block size b.
+
 When asked for T and G, some sample values which work are T = 64 and G = 32. T = 64 and G = 48 work.
 
 ### For Youtube
