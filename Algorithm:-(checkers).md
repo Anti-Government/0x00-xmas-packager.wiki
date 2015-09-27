@@ -2,7 +2,7 @@ The algorithm is called checkers because of the characteristic checkerboard patt
 
 ![](http://s18.postimg.org/vvuaxlhuh/checkers.png)
 
-This pattern is caused because the alternating pixel values are increased in order to embed the bits. This is formed from the square alternating sgn matrix of block size b.
+This pattern is caused by the alternating pixel values that are increased in order to embed the bits. This is formed from the square alternating sgn matrix of block size b.
 
 For robustness, one can use a stronger error correcting code; however, increasing block_size achieves the same effect.
 
