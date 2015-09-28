@@ -49,12 +49,12 @@ Compress these to a rar.
 
 ### Do I have to use error correcting codes?
 
-No. It isn't necessary, if your file is not fragile. Certain files, such as uncompressed raster images, DOC files, text files, or PDF files, the file can manage a few bit errors. However see the main page for an illustration of what even a small error can do. This is called the Avalanche effect in computer science.
+No. It isn't necessary, if your file is not fragile. Certain files, such as uncompressed raster images, DOC files, text files, or PDF files, the file can manage a few bit errors. However see the main page for an illustration of what even a small error can do. This is called the Avalanche effect in computer science. It is recommended that you use these for YouTube.
 
 ### How do I embed a file within each frame? (Instead of the entire video)
 
 Choose a file smaller than the frame's embedding capacity. This is specific to the algorithm. If it is smaller than the frame's embedding capacity, xmas-packager will put the file in each frame, instead of the whole video.
 
-### Can I use encryption?
+### Can I use encryption before stegging the video?
 
 At your own risk. I'm unsure how encryption affects steganalysis detection, but I have a few pessimistic thoughts that I want to investigate.
