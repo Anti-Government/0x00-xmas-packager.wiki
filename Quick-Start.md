@@ -37,3 +37,20 @@ C:/Whatever> ffmpeg -i video.mp4 -c:v rawvideo -pix_fmt yuv420p out.yuv (Windows
 Run xmas-Packager. Recover the file. You'll need the parameters that you used to encode it, but this shouldn't be more than memorizing 3-4 small numbers. For now at least, but we're hoping to have keys automatically generated for each video.
 
 #### Share the video with your friends! If they have the parameters they can download the file.
+
+# FAQ
+### I have multiple picture files I want to hide. How do I hide them?
+
+Compress them to a rar. Use the rar when you're stegging the video.
+
+### I have multiple rar files I want to hide. How do I hide them?
+
+Compress these to a rar.
+
+### Do I have to use error correcting codes?
+
+No. It isn't necessary, if your file is not fragile. Certain files, such as uncompressed raster images, DOC files, text files, or PDF files, the file can manage a few bit errors. However see the main page for an illustration of what even a small error can do. This is called the Avalanche effect in computer science.
+
+### How do I embed a file within each frame? (Instead of the entire video)
+
+Choose a file smaller than the frame's embedding capacity. This is specific to the algorithm. If it is smaller than the frame's embedding capacity, xmas-packager will put the file in each frame, instead of the whole video.
