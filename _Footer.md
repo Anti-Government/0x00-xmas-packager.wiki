@@ -1,1 +1,1 @@
-(checkers) may be weak to statistical analysis. If you need invisibility, adjust G.
+(checkers) may be weak to statistical analysis. We are investigating this.
