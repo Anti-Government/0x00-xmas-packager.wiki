@@ -36,4 +36,4 @@ C:/Whatever> ffmpeg -i video.mp4 -c:v rawvideo -pix_fmt yuv420p out.yuv (Windows
 
 Run xmas-Packager. Recover the file. You'll need the parameters that you used to encode it, but this shouldn't be more than memorizing 3-4 small numbers. For now at least, but we're hoping to have keys automatically generated for each video.
 
-#### Share the video with your friends!
+#### Share the video with your friends! If they have the parameters they can download the file.
