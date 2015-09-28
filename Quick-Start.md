@@ -16,7 +16,7 @@ $ sudo ffmpeg -video_size 1280x720 -pixel_format yuv420p -i akiyo.yuv  -filter s
 
 C:/Whatever> ffmpeg -video_size 1280x720 -pixel_format yuv420p -i input.yuv  -filter scale=1280:720  -framerate 25 -c:v libx264 -preset veryslow -qp 0 -pix_fmt yuv420p output.mp4 (Windows User)
 
-### Upload the MP4 file to YouTube.]
+### Upload the MP4 file to YouTube.
 
 ### To Download
 
@@ -28,7 +28,7 @@ So download an older version of Firefox. Version 33 works. Disable Flash and use
 
 You'll see some options. Click media. Scroll down until you see "VIDEO". Save this as any filename.mp4.
 
-Now carry out these commands.
+### Now carry out these commands.
 
 $ sudo ffmpeg -i video.mp4 -c:v rawvideo -pix_fmt yuv420p out.yuv  (Ubuntu Terminal)
 
@@ -36,4 +36,4 @@ C:/Whatever> ffmpeg -i video.mp4 -c:v rawvideo -pix_fmt yuv420p out.yuv (Windows
 
 Run xmas-Packager. Recover the file. You'll need the parameters that you used to encode it, but this shouldn't be more than memorizing 3-4 small numbers. For now at least, but we're hoping to have keys automatically generated for each video.
 
-Share the video with your friends!
+#### Share the video with your friends!
