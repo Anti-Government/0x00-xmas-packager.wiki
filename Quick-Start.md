@@ -54,3 +54,7 @@ No. It isn't necessary, if your file is not fragile. Certain files, such as unco
 ### How do I embed a file within each frame? (Instead of the entire video)
 
 Choose a file smaller than the frame's embedding capacity. This is specific to the algorithm. If it is smaller than the frame's embedding capacity, xmas-packager will put the file in each frame, instead of the whole video.
+
+### Can I use encryption?
+
+At your own risk. I'm unsure how encryption affects steganalysis detection, but I have a few pessimistic thoughts that I want to investigate.
